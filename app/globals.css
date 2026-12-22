@@ -18,7 +18,7 @@
 
   --tracking-display: -0.03em;
   --tracking-tight: -0.02em;
-  --tracking-label: 0.06em;
+  --tracking-label: 0.08em;
 }
 
 @theme inline {
@@ -42,6 +42,15 @@ body {
   color: var(--black);
   margin: 0;
   min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input {
+  font-family: inherit;
 }
 
 /* Typography utilities aligned to design system */
@@ -76,4 +85,8 @@ body {
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.logo-invert {
+  filter: invert(1);
 }
