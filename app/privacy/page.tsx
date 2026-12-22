@@ -17,7 +17,7 @@ export default function PrivacyPage() {
         dek="This page covers the Coconut corporate website. Purchases on the shop follow the shop privacy policy."
       />
       <section className="px-5 py-16 md:px-8">
-        <div className="mx-auto max-w-3xl space-y-8 leading-relaxed text-black/75">
+        <div className="mx-auto max-w-3xl space-y-8 text-[15px] leading-relaxed text-muted">
           <p>
             Coconut, LLC operates coc0nut.com. This corporate site collects the
             information you choose to send us — for example an email address

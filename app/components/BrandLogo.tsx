@@ -17,7 +17,7 @@ export function BrandLogo({ invert, className, priority }: BrandLogoProps) {
         width={211}
         height={35}
         priority={priority}
-        className={cn("h-7 w-auto md:h-8", invert && "logo-invert")}
+        className={cn("h-8 w-auto md:h-9", invert && "logo-invert")}
       />
     </Link>
   );

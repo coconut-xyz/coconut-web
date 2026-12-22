@@ -20,9 +20,9 @@ export default function MissionPage() {
       <section className="px-5 py-16 md:px-8">
         <div className="mx-auto grid max-w-7xl gap-16 lg:grid-cols-3">
           <article>
-            <p className="text-label text-black/45">01</p>
-            <h2 className="text-section mt-3 text-2xl">Lifestyle</h2>
-            <p className="mt-4 leading-relaxed text-black/70">
+            <p className="text-label text-muted">01</p>
+            <h2 className="text-section mt-3 text-[22px]">Lifestyle</h2>
+            <p className="mt-4 text-[14px] leading-relaxed text-muted">
               Apparel, swim, beauty, and pantry goods should feel edited. The
               shop is a wardrobe and a household, not a warehouse. Hawaii Story
               pieces carry the islands in the lettering; everyday staples carry
@@ -30,9 +30,9 @@ export default function MissionPage() {
             </p>
           </article>
           <article>
-            <p className="text-label text-black/45">02</p>
-            <h2 className="text-section mt-3 text-2xl">Commerce</h2>
-            <p className="mt-4 leading-relaxed text-black/70">
+            <p className="text-label text-muted">02</p>
+            <h2 className="text-section mt-3 text-[22px]">Commerce</h2>
+            <p className="mt-4 text-[14px] leading-relaxed text-muted">
               The store at shop.coc0nut.com is the retail expression of the
               brand. This corporate site points there on purpose. Checkout,
               inventory, and fulfillment stay on the shop; story, membership,
@@ -40,9 +40,9 @@ export default function MissionPage() {
             </p>
           </article>
           <article>
-            <p className="text-label text-black/45">03</p>
-            <h2 className="text-section mt-3 text-2xl">Technology</h2>
-            <p className="mt-4 leading-relaxed text-black/70">
+            <p className="text-label text-muted">03</p>
+            <h2 className="text-section mt-3 text-[22px]">Technology</h2>
+            <p className="mt-4 text-[14px] leading-relaxed text-muted">
               Pay, wireless, the app, and AI are how Coconut stays with a member
               after the bag is packed. Music, TV, news, and travel complete the
               day. The mission is to keep those services coherent, reachable,
@@ -52,18 +52,15 @@ export default function MissionPage() {
         </div>
       </section>
 
-      <section className="border-t border-black/10 px-5 py-16 md:px-8">
-        <div className="mx-auto max-w-3xl">
-          <h2 className="text-section text-3xl">How the brand speaks</h2>
-          <p className="mt-6 leading-relaxed text-black/70">
-            Helvetica. Black and white. Photography with room around it. Copy
+      <section className="border-t border-line px-5 py-16 md:px-8">
+        <div className="mx-auto max-w-3xl text-center">
+          <h2 className="text-section text-[28px]">How the brand speaks</h2>
+          <p className="mt-6 text-[15px] leading-relaxed text-muted">
+            Helvetica. Charcoal and white. Photography with room around it. Copy
             that is direct. Coconut does not decorate its way into attention.
             The wordmark, the palm, and the work are enough.
           </p>
-          <Link
-            href="/company"
-            className="mt-8 inline-block text-label underline underline-offset-4"
-          >
+          <Link href="/company" className="btn mt-8">
             Back to About Coconut
           </Link>
         </div>

@@ -52,16 +52,16 @@ export default function ContactPage() {
       <section className="px-5 py-16 md:px-8">
         <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-2 lg:grid-cols-3">
           {desks.map((desk) => (
-            <article key={desk.title} className="border-t border-black/10 pt-6">
+            <article key={desk.title} className="border-t border-line pt-6">
               <h2 className="text-label">{desk.title}</h2>
               <ul className="mt-4 space-y-3">
                 {desk.lines.map((line) => (
                   <li key={line.label}>
-                    <a href={line.href} className="text-lg hover:underline">
+                    <a href={line.href} className="text-[18px] hover:underline">
                       {line.label}
                     </a>
                     {"note" in line && line.note ? (
-                      <span className="mt-1 block text-sm text-black/45">
+                      <span className="mt-1 block text-[13px] text-muted">
                         {line.note}
                       </span>
                     ) : null}

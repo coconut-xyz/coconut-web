@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { PageHero } from "@/app/components/PageHero";
-import { SERVICES } from "@/app/lib/site";
+import { PromoBox } from "@/app/components/PromoBox";
+import { SERVICE_PROMOS } from "@/app/lib/promos";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -17,20 +17,19 @@ export default function ServicesPage() {
         title="The Coconut ecosystem"
         dek="Nine services sit beside the shop. Each one has a dedicated page, with live destinations where they already exist."
       />
-      <section className="px-5 py-16 md:px-8">
-        <ul className="mx-auto grid max-w-7xl gap-10 md:grid-cols-2 lg:grid-cols-3">
-          {SERVICES.map((service) => (
-            <li key={service.slug} className="border-t border-black/10 pt-6">
-              <Link href={`/services/${service.slug}`} className="group block">
-                <p className="text-label text-black/40">{service.kicker}</p>
-                <h2 className="text-section mt-2 text-3xl group-hover:underline">
-                  {service.name}
-                </h2>
-                <p className="mt-4 text-black/65">{service.summary}</p>
-              </Link>
-            </li>
+      <section className="px-3 py-12 md:px-4">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {SERVICE_PROMOS.map((item) => (
+            <PromoBox
+              key={item.slug}
+              href={`/services/${item.slug}`}
+              image={item.image}
+              kicker={item.kicker}
+              title={item.title}
+              cta="Explore"
+            />
           ))}
-        </ul>
+        </div>
       </section>
     </>
   );

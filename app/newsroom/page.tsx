@@ -18,15 +18,15 @@ export default function NewsroomPage() {
         dek="Company news, service launches, and the record of what Coconut is building."
       />
       <section className="px-5 py-16 md:px-8">
-        <div className="mx-auto max-w-7xl divide-y divide-black/10">
+        <div className="mx-auto max-w-7xl divide-y divide-line">
           {NEWSROOM_STORIES.map((story) => {
             const inner = (
               <>
-                <p className="text-label text-black/45">{story.date}</p>
-                <h2 className="text-section mt-3 text-2xl md:text-3xl">
+                <p className="text-label text-muted">{story.date}</p>
+                <h2 className="text-section mt-3 text-[22px] md:text-[28px]">
                   {story.title}
                 </h2>
-                <p className="mt-3 max-w-3xl text-black/65">{story.dek}</p>
+                <p className="mt-3 max-w-3xl text-[14px] text-muted">{story.dek}</p>
               </>
             );
             return story.external ? (
@@ -50,7 +50,7 @@ export default function NewsroomPage() {
             );
           })}
         </div>
-        <p className="mx-auto mt-8 max-w-7xl text-sm text-black/55">
+        <p className="mx-auto mt-8 max-w-7xl text-[13px] text-muted">
           Product and community posts also run in the{" "}
           <a
             href={`${SHOP_URL}/blogs/news`}

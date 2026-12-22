@@ -43,32 +43,29 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       <section className="px-5 py-16 md:px-8">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <p className="text-lg leading-relaxed text-black/75">{service.body}</p>
+            <p className="text-[15px] leading-relaxed text-muted">{service.body}</p>
             <ul className="mt-10 space-y-3">
               {service.points.map((point) => (
-                <li key={point} className="border-t border-black/10 pt-3">
+                <li key={point} className="border-t border-line pt-3 text-[14px]">
                   {point}
                 </li>
               ))}
             </ul>
           </div>
           <aside className="lg:col-span-4 lg:col-start-9">
-            <div className="border border-black/10 p-8">
+            <div className="border border-line p-8">
               <p className="text-label">Next</p>
               {ctaExternal ? (
                 <a
                   href={service.cta.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-5 inline-block bg-black px-5 py-3 text-label text-white"
+                  className="btn mt-5"
                 >
                   {service.cta.label}
                 </a>
               ) : (
-                <Link
-                  href={service.cta.href}
-                  className="mt-5 inline-block bg-black px-5 py-3 text-label text-white"
-                >
+                <Link href={service.cta.href} className="btn mt-5">
                   {service.cta.label}
                 </Link>
               )}

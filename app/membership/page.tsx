@@ -20,31 +20,28 @@ export default function MembershipPage() {
       <section className="px-5 py-16 md:px-8">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2">
           <div>
-            <h2 className="text-section text-3xl">What membership holds</h2>
-            <ul className="mt-8 space-y-4 text-black/70">
+            <h2 className="text-section text-[28px]">What membership holds</h2>
+            <ul className="mt-8 space-y-4 text-[14px] text-muted">
               <li>A Coconut account that can sit beside Pay and Wireless.</li>
               <li>Notes on shop arrivals, events, and member offers.</li>
               <li>A direct line to membership services.</li>
               <li>A path into Coconut TV, Music, and the app as they open.</li>
             </ul>
           </div>
-          <div className="border border-black/10 p-8">
+          <div className="border border-line p-8">
             <p className="text-label">Membership services</p>
             <p className="mt-4 text-lg">
               <a href={`mailto:${CONTACT.membership}`} className="underline">
                 {CONTACT.membership}
               </a>
             </p>
-            <p className="mt-4 text-black/65">
+            <p className="mt-4 text-muted">
               Toll-free{" "}
               <a href={CONTACT.tollFreeHref} className="underline">
                 {CONTACT.tollFree}
               </a>
             </p>
-            <Link
-              href="/contact"
-              className="mt-8 inline-block text-label underline underline-offset-4"
-            >
+            <Link href="/contact" className="btn mt-8">
               All contact details
             </Link>
           </div>

@@ -7,23 +7,24 @@ export function ProductCard({ product }: { product: CatalogProduct }) {
       href={product.href}
       target="_blank"
       rel="noopener noreferrer"
-      className="group block"
+      className="group block text-center"
     >
-      <div className="relative aspect-square overflow-hidden bg-neutral-100">
+      <div className="relative aspect-[3/4] overflow-hidden bg-white">
         <Image
           src={product.image}
           alt={product.title}
           fill
           sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-          className="object-contain p-6 transition duration-500 group-hover:scale-[1.03]"
+          className="object-contain p-4 transition duration-500 group-hover:scale-[1.04]"
         />
       </div>
       <div className="mt-4">
-        <p className="text-label text-black/40">{product.collection ?? "Coconut"}</p>
-        <h3 className="mt-1 text-base font-medium">{product.title}</h3>
+        <p className="text-[12px] text-muted">Coconut</p>
+        <h3 className="mt-1 text-[13px] text-ink">{product.title}</h3>
         {product.price ? (
-          <p className="mt-1 text-sm text-black/60">${product.price}</p>
+          <p className="mt-1 text-[13px] text-ink">${product.price}</p>
         ) : null}
+        <span className="btn btn-outline mt-4">Shop now</span>
       </div>
     </a>
   );

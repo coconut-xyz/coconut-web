@@ -19,26 +19,22 @@ export function NewsletterForm() {
   }
 
   return (
-    <div>
-      <p className="text-label">Stay connected</p>
-      <p className="mt-3 max-w-md text-sm leading-relaxed text-white/80">
-        Sign up for Coconut updates on new arrivals, membership, and company
-        news. Read our{" "}
-        <Link href="/privacy" className="underline underline-offset-2">
-          Privacy Policy
-        </Link>
-        .
+    <div className="mx-auto max-w-xl text-center">
+      <p className="text-label text-white">Stay connected</p>
+      <p className="mt-3 text-[13px] leading-relaxed text-white/60">
+        Sign up for Coconut updates to receive information about new arrivals,
+        future events and specials.
       </p>
       {status === "ok" ? (
-        <p className="mt-6 text-sm text-white">
-          You are on the list. Watch {""}
+        <p className="mt-6 text-[13px] text-white">
+          You are on the list. Watch{" "}
           <a href="mailto:info@coc0nut.com" className="underline">
             info@coc0nut.com
           </a>{" "}
           for Coconut notes.
         </p>
       ) : (
-        <form onSubmit={onSubmit} className="mt-6 flex max-w-md flex-col gap-3 sm:flex-row">
+        <form onSubmit={onSubmit} className="mt-6">
           <label className="sr-only" htmlFor="newsletter-email">
             Email address
           </label>
@@ -51,21 +47,28 @@ export function NewsletterForm() {
               setStatus("idle");
             }}
             placeholder="Email address"
-            className="h-11 flex-1 border border-white/25 bg-transparent px-4 text-sm text-white outline-none placeholder:text-white/40 focus:border-white"
+            className="h-11 w-full border border-white/30 bg-transparent px-4 text-[13px] text-white outline-none placeholder:text-white/40 focus:border-white"
             autoComplete="email"
             required
           />
           <button
             type="submit"
-            className="h-11 bg-white px-6 text-label text-black hover:bg-white/90"
+            className="mt-3 inline-flex h-11 w-full items-center justify-center border border-white bg-transparent text-[13px] uppercase tracking-[0.05em] text-white hover:bg-white hover:text-ink"
           >
-            Sign up
+            Subscribe
           </button>
         </form>
       )}
       {status === "error" ? (
-        <p className="mt-3 text-sm text-white/70">Enter a valid email address.</p>
+        <p className="mt-3 text-[13px] text-white/70">Enter a valid email address.</p>
       ) : null}
+      <p className="mt-4 text-[12px] text-white/50">
+        Read our{" "}
+        <Link href="/privacy" className="underline underline-offset-2">
+          Privacy Policy
+        </Link>
+        .
+      </p>
     </div>
   );
 }
