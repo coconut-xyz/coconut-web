@@ -2,7 +2,7 @@
 
 **Source of truth for the public site rebuild (coc0nut.com).**
 
-American Apparel typography × Crate & Barrel build-out × strict black & white + controlled glass morphism.
+The live corporate site follows the Shella fashion-store aesthetic used on [shop.coc0nut.com](https://shop.coc0nut.com): white canvas, charcoal `#141414` ink, muted `#858585` secondary text, hairline `#e5e5e5` dividers, uppercase tracked labels, and sharp 0px corners. Where this document’s earlier American Apparel / glass notes conflict with that Shella system, Shella wins.
 
 ---
 
